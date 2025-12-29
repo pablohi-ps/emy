@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Emily ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffb6c1, #ffdde1);
+            color: #4a1c2f;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 90px 20px 50px;
+            animation: fadeDown 1.5s ease;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .heart {
+            font-size: 3.2rem;
+            animation: pulse 1.5s infinite;
+            margin-top: 20px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.25); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section {
+            max-width: 950px;
+            margin: auto;
+            padding: 45px 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.82);
+            border-radius: 25px;
+            padding: 45px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+            text-align: center;
+            animation: fadeUp 1.4s ease;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3rem;
+            margin-bottom: 25px;
+        }
+
+        .card p {
+            font-size: 1.12rem;
+            line-height: 1.9;
+            margin-bottom: 18px;
+        }
+
+        /* GALERÍA */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+            margin-top: 45px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            border-radius: 22px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+            transition: transform 0.4s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* FORMULARIO */
+        .form-container {
+            margin-top: 60px;
+            background: rgba(255, 255, 255, 0.88);
+            padding: 45px;
+            border-radius: 25px;
+        }
+
+        .form-container h3 {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.1rem;
+            margin-bottom: 25px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 14px 16px;
+            border-radius: 12px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        textarea {
+            resize: none;
+            min-height: 130px;
+        }
+
+        button {
+            background: #c2185b;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 14px;
+            font-size: 1.15rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #a0154a;
+            transform: scale(1.03);
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 15px;
+            font-size: 0.95rem;
+            opacity: 0.85;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.3rem; }
+            .card h2 { font-size: 1.9rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Emily Daniela Godoy Tafur</h1>
+    <p>
+        Esta página no es solo un detalle…  
+        es la forma más sincera que encontré de decirte cuánto te amo.
+    </p>
+    <div class="heart">❤️</div>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Lo que siento por ti</h2>
+        <p>
+            Emily, llegaste a mi vida cuando no sabía que necesitaba tanto a alguien.
+            Desde entonces, cada día tiene sentido, cada momento tiene valor
+            y cada pensamiento termina llevándome a ti.
+        </p>
+        <p>
+            Eres la luz de mi vida, mi calma en el caos,
+            mi sonrisa cuando el día pesa.
+            No hay un solo instante en el que no agradezca tu existencia.
+        </p>
+        <p>
+            Nunca quisiera que te alejes de mí,
+            porque mi corazón encontró su hogar contigo
+            y no quiere habitar en ningún otro lugar.
+        </p>
+    </div>
+
+    <div class="card" style="margin-top:50px;">
+        <h2>Mi promesa</h2>
+        <p>
+            Prometo cuidarte, escucharte y respetarte.
+            Prometo elegirte incluso en los días difíciles.
+            Prometo amarte con hechos, no solo con palabras.
+        </p>
+        <p>
+            Siempre estaré a tu lado, hoy, mañana y todos los días que vengan.
+        </p>
+    </div>
+
+    <div class="gallery">
+        <img src="foto1.jpg.jpeg" alt="Nuestro amor 1">
+        <img src="foto2.jpg.jpeg" alt="Nuestro amor 2">
+        <img src="foto3.jpg.jpeg" alt="Nuestro amor 3">
+    </div>
+
+    <div class="form-container">
+        <h3>¿Te quedarías conmigo? 💍</h3>
+        <form onsubmit="enviarMensaje(event)">
+            <input type="text" placeholder="Tu nombre" required>
+            <textarea placeholder="Escribe aquí lo que sientes..." required></textarea>
+            <button type="submit">Responder desde el corazón ❤️</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    Hecho con amor infinito, solo para ti 💕
+</footer>
+
+<script>
+    function enviarMensaje(event) {
+        event.preventDefault();
+        alert("Gracias por existir y por ser parte de mi vida ❤️");
+    }
+</script>
+
+</body>
+</html>
